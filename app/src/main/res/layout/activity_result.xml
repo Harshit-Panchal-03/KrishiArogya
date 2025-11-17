@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_horizontal">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/resultTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Leaf Disease Result"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Leaf Image Preview -->
+        <ImageView
+            android:id="@+id/resultImage"
+            android:layout_width="280dp"
+            android:layout_height="280dp"
+            android:background="#E0E0E0"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="25dp"
+            android:padding="5dp"
+            android:src="@drawable/ic_launcher_foreground" />
+
+        <!-- Result Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:elevation="4dp"
+            android:orientation="vertical"
+            android:layout_marginBottom="20dp"
+            android:layout_marginTop="10dp"
+            android:gravity="center_horizontal"
+            android:layout_margin="10dp">
+
+            <!-- Disease Name -->
+            <TextView
+                android:id="@+id/diseaseName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Disease: Loading..."
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#1B5E20"
+                android:layout_marginBottom="10dp" />
+
+            <!-- Confidence -->
+            <TextView
+                android:id="@+id/confidenceValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Confidence: --%"
+                android:textSize="18sp"
+                android:textColor="#424242"
+                android:layout_marginBottom="15dp" />
+
+            <!-- Solution Text -->
+            <TextView
+                android:id="@+id/diseaseSolution"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Solution will appear here..."
+                android:textSize="16sp"
+                android:textColor="#4E4E4E" />
+        </LinearLayout>
+
+        <!-- Scan Again Button -->
+        <Button
+            android:id="@+id/scanAgainBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔄 Scan Another Leaf"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#388E3C"
+            android:padding="10dp"
+            android:textSize="18sp"
+            android:layout_marginTop="15dp" />
+
+    </LinearLayout>
+</ScrollView>
+
